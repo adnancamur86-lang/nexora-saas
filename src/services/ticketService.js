@@ -216,13 +216,19 @@ export class TicketService {
     
     const embed = new EmbedBuilder()
       .setColor(this.ctx.store.get("settings.theme.accent", 0x5865f2))
+      .setAuthor({ name: "Başvuru Paneli" })
       .setDescription(`${emojiMarkup(this.ctx, "ticket_donate") || ""} **ekip başvuru Sistemi**\nBaşvuru oluşturmak için aşağıdaki menüden size uygun olan kategoriyi seçiniz.\n\n-# 2014 kingdom | 2014 kingdom | Başvuru Sistemi`)
       .setImage(visuals.image);
 
-    const message = await channel.send({
+    const sendPayload = {
       embeds: [embed],
       components: [menuRow]
-    });
+    };
+    if (visuals.files && visuals.files.length > 0) {
+      sendPayload.files = visuals.files;
+    }
+
+    const message = await channel.send(sendPayload);
     
     return message;
   }
