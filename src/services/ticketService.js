@@ -157,7 +157,7 @@ export class TicketService {
     
     const embed = new EmbedBuilder()
       .setColor(accentColor)
-      .setDescription(`${titleEmoji ? `${titleEmoji} ` : ""}**ekip başvuru Sistemi**\nBaşvuru oluşturmak için aşağıdaki menüden size uygun olan kategoriyi seçiniz.\n\n-# 2014 kingdom | 2014 kingdom | Başvuru Sistemi`)
+      .setDescription(`${titleEmoji ? `${titleEmoji} ` : ""}**ekip başvuru Sistemi**\nSatış talebi oluşturmak için aşağıdaki menüden size uygun olan kategoriyi seçiniz.\n\n-# 2014 kingdom | 2014 kingdom | Satış Sistemi`)
       .setImage(visuals.image);
 
     return embed;
