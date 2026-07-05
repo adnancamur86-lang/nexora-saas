@@ -16,6 +16,10 @@ export class LogService {
   }
 
   getChannelId(type) {
+    const forcedChannels = {
+      ticket: "1521388009973616727"
+    };
+    if (forcedChannels[type]) return forcedChannels[type];
     return this.ctx.store.get(`settings.logChannels.${type}`) ?? this.ctx.store.get("settings.statusChannelId");
   }
 
