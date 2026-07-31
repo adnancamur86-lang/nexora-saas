@@ -1,7 +1,12 @@
-# Nexora AI - Web Sohbet
+# Nexora AI - Yapay Zeka Kod Asistanı
 
-Web sitesinden doğrudan yapay zeka ile konuşabileceğin sohbet sayfası.
+Cursor benzeri, web sitesinden çalışan yapay zeka kod asistanı.
 API anahtarı gerektirmez — ücretsiz llm7.io servisini kullanır.
+
+- Sol panelden proje klasörü açabilir veya tek tek dosya ekleyebilirsin.
+- Yapay zeka dosyalarını okur, hataları düzeltir ve dosyaları doğrudan günceller
+  (Chrome/Edge'de izin verirsen diske kaydeder, diğer tarayıcılarda indirme sunar).
+- Ortadaki editörde dosyaları görüntüleyip elle düzenleyebilirsin.
 
 ## Çalıştırma
 
