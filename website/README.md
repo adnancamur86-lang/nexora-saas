@@ -1,4 +1,4 @@
-# Nexora AI - Yapay Zeka Kod Asistanı
+# ONZ AI - Yapay Zeka Kod Asistanı
 
 Cursor benzeri, web sitesinden çalışan yapay zeka kod asistanı.
 API anahtarı gerektirmez — ücretsiz llm7.io servisini kullanır.

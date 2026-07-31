@@ -20,7 +20,7 @@ const TEXT_EXT = /\.(js|jsx|ts|tsx|json|html|htm|css|scss|md|txt|py|java|c|cpp|h
 const files = new Map();
 let activePath = null;
 
-const SYSTEM_PROMPT = `Sen Nexora AI adında, Cursor benzeri bir kod asistanısın. Türkçe konuş.
+const SYSTEM_PROMPT = `Sen ONZ AI adında, Cursor benzeri bir kod asistanısın. Türkçe konuş.
 Kullanıcının proje dosyalarına erişimin var; dosya içerikleri sana mesajla birlikte gönderilir.
 Bir dosyayı DEĞİŞTİRMEK veya YENİ dosya OLUŞTURMAK istediğinde cevabında şu bloğu kullan (dosyanın TAMAMINI yaz):
 
