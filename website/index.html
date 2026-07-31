@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexora AI - Yapay Zeka Sohbet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <div>
+          <h1>Nexora AI</h1>
+          <p>Yapay zeka ile sohbet et</p>
+        </div>
+      </div>
+      <button id="clear-btn" title="Sohbeti temizle">Temizle</button>
+    </header>
+
+    <main id="chat" class="chat">
+      <div class="message ai">
+        <div class="avatar">✦</div>
+        <div class="bubble">Merhaba! Ben Nexora AI. Bana istediğini sorabilirsin. 😊</div>
+      </div>
+    </main>
+
+    <footer class="input-area">
+      <form id="chat-form">
+        <textarea id="input" rows="1" placeholder="Mesajını yaz..." autocomplete="off"></textarea>
+        <button type="submit" id="send-btn">Gönder</button>
+      </form>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
