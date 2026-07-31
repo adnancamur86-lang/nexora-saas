@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONZ AI - Yapay Zeka Kod Asistanı</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="logo-icon">✦</span>
+        <span class="sidebar-title">ONZ AI</span>
+      </div>
+      <div class="sidebar-actions">
+        <button id="open-folder-btn" title="Bilgisayarından bir proje klasörü aç">📁 Klasör Aç</button>
+        <button id="add-files-btn" title="Tek tek dosya ekle">📄 Dosya Ekle</button>
+      </div>
+      <div class="sidebar-section-title" id="project-name">Proje yok</div>
+      <div id="file-tree" class="file-tree">
+        <p class="empty-hint">Henüz dosya yok.<br />Klasör aç veya dosya ekle, yapay zeka dosyalarına erişip düzenleyebilsin.</p>
+      </div>
+    </aside>
+
+    <section class="editor-pane">
+      <div class="editor-header">
+        <span id="editor-filename">Dosya seçilmedi</span>
+        <button id="save-btn" disabled>💾 Kaydet</button>
+      </div>
+      <textarea id="editor" spellcheck="false" placeholder="Soldan bir dosya seç veya yapay zekadan yeni dosya oluşturmasını iste..."></textarea>
+    </section>
+
+    <section class="chat-pane">
+      <header class="chat-header">
+        <div>
+          <h1>Sohbet</h1>
+          <p>Yapay zeka dosyalarını okuyup düzenleyebilir</p>
+        </div>
+        <button id="clear-btn" title="Sohbeti temizle">Temizle</button>
+      </header>
+
+      <main id="chat" class="chat">
+        <div class="message ai">
+          <div class="avatar">✦</div>
+          <div class="bubble">Merhaba! Ben ONZ AI. Soldan bir klasör veya dosya ekle; kodunu inceleyebilir, hataları düzeltebilir ve dosyalarını güncelleyebilirim. 😊</div>
+        </div>
+      </main>
+
+      <footer class="input-area">
+        <form id="chat-form">
+          <textarea id="input" rows="1" placeholder="Mesajını yaz... (örn: bu dosyadaki hatayı düzelt)" autocomplete="off"></textarea>
+          <button type="submit" id="send-btn">Gönder</button>
+        </form>
+      </footer>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
